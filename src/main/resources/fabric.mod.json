@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "quick_admin",
+  "version": "${version}",
+  "name": "Quick Admin",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "GPL-3.0-only",
+  "icon": "assets/quick_admin/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "fabric-datagen": [
+      "fi.MintySway.quick_admin.client.Quick_adminDataGenerator"
+    ],
+    "main": [
+      "fi.MintySway.quick_admin.Quick_admin"
+    ]
+  },
+  "mixins": [
+    "quick_admin.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
