@@ -1,7 +1,7 @@
 # Quick Admin
 
 **Quick Admin** is a server-sided Minecraft mod for Fabric that adds useful administration and player utility commands. It makes managing your server easier with simple commands for banning players, teleporting, and managing homes.
-
+** FTB Releases are for the Feed The Beast Modpacks.
 ## Features
 
 - **Player Administration** – Ban players with a specified duration and reason.
